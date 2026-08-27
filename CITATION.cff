@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BTS-AgentBench, please cite the accompanying paper."
+title: "BTS-AgentBench: A Deterministic, Replayable Pipeline from Read-Only Telemetry Logs to Agent Benchmarks"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Jeong-Yoon
+repository-code: "https://github.com/kjy7567/BTS-AgentBench"
+license: MIT
+version: "0.1.0"
+date-released: 2026-08-27

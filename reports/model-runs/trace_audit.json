@@ -1,0 +1,164 @@
+{
+  "report_type": "retained-trace-clean-release-audit",
+  "bts_test_rows": 89,
+  "bts_test_sha256": "91b43d2e424df1146989350a9097a103243b08c1ce1e55f1959bf2913b09dc30",
+  "xai4heat_test_rows": 41,
+  "xai4heat_test_sha256": "860aacd16b1fd8f7114eb05015c18b3a88efba566de3c9330dabed7b7cecb8e9",
+  "models": {
+    "gpt-5.5": {
+      "rows": 89,
+      "labels": {
+        "accomplished": 79,
+        "partially_accomplished": 10
+      },
+      "protocol_success": 86,
+      "task_success": 80,
+      "clean_contract_bindings_verified": 89,
+      "deterministic_rescores_matched": 89,
+      "prompt_profile": "gpt55-bts",
+      "system_prompts_verified": 89,
+      "by_family": {
+        "day_mean_lookup": {
+          "accomplished": 10
+        },
+        "point_disambiguation": {
+          "accomplished": 8,
+          "partially_accomplished": 2
+        },
+        "quality_gate": {
+          "accomplished": 9
+        },
+        "relative_24h_mean_lookup": {
+          "accomplished": 10
+        },
+        "timestamp_nearest_lookup": {
+          "accomplished": 10
+        },
+        "timestamp_value_lookup": {
+          "accomplished": 9,
+          "partially_accomplished": 1
+        },
+        "window_mean_lookup": {
+          "accomplished": 9,
+          "partially_accomplished": 1
+        },
+        "window_pairwise_compare": {
+          "accomplished": 6,
+          "partially_accomplished": 4
+        },
+        "window_rank": {
+          "accomplished": 8,
+          "partially_accomplished": 2
+        }
+      }
+    },
+    "gemini-3.1-pro-openrouter": {
+      "rows": 89,
+      "labels": {
+        "accomplished": 71,
+        "partially_accomplished": 18
+      },
+      "protocol_success": 81,
+      "task_success": 72,
+      "clean_contract_bindings_verified": 89,
+      "deterministic_rescores_matched": 89,
+      "prompt_profile": "bts-guided",
+      "system_prompts_verified": 89,
+      "by_family": {
+        "day_mean_lookup": {
+          "accomplished": 8,
+          "partially_accomplished": 2
+        },
+        "point_disambiguation": {
+          "accomplished": 5,
+          "partially_accomplished": 5
+        },
+        "quality_gate": {
+          "accomplished": 9
+        },
+        "relative_24h_mean_lookup": {
+          "accomplished": 9,
+          "partially_accomplished": 1
+        },
+        "timestamp_nearest_lookup": {
+          "accomplished": 10
+        },
+        "timestamp_value_lookup": {
+          "accomplished": 10
+        },
+        "window_mean_lookup": {
+          "accomplished": 10
+        },
+        "window_pairwise_compare": {
+          "accomplished": 5,
+          "partially_accomplished": 5
+        },
+        "window_rank": {
+          "accomplished": 5,
+          "partially_accomplished": 5
+        }
+      }
+    },
+    "claude-opus-4.7-openrouter": {
+      "rows": 89,
+      "labels": {
+        "accomplished": 58,
+        "partially_accomplished": 31
+      },
+      "protocol_success": 81,
+      "task_success": 62,
+      "clean_contract_bindings_verified": 89,
+      "deterministic_rescores_matched": 89,
+      "prompt_profile": "bts-guided",
+      "system_prompts_verified": 89,
+      "by_family": {
+        "day_mean_lookup": {
+          "accomplished": 7,
+          "partially_accomplished": 3
+        },
+        "point_disambiguation": {
+          "accomplished": 6,
+          "partially_accomplished": 4
+        },
+        "quality_gate": {
+          "accomplished": 8,
+          "partially_accomplished": 1
+        },
+        "relative_24h_mean_lookup": {
+          "accomplished": 9,
+          "partially_accomplished": 1
+        },
+        "timestamp_nearest_lookup": {
+          "accomplished": 7,
+          "partially_accomplished": 3
+        },
+        "timestamp_value_lookup": {
+          "accomplished": 5,
+          "partially_accomplished": 5
+        },
+        "window_mean_lookup": {
+          "accomplished": 7,
+          "partially_accomplished": 3
+        },
+        "window_pairwise_compare": {
+          "accomplished": 5,
+          "partially_accomplished": 5
+        },
+        "window_rank": {
+          "accomplished": 4,
+          "partially_accomplished": 6
+        }
+      }
+    }
+  },
+  "xai4heat": {
+    "model": "gpt-5.5",
+    "rows": 41,
+    "accomplished": 41,
+    "protocol_success": 41,
+    "task_success": 41,
+    "clean_contract_bindings_verified": 41,
+    "deterministic_rescores_matched": 41,
+    "prompt_profile": "xai4heat"
+  }
+}
